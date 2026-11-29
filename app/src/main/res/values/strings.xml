@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">KnowMyAge</string>
+    <string name="brand_tagline">Precision Age, Serial &amp; Expiration Registry</string>
+    <string name="nav_age">Age</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_decoders">Decoders</string>
+    <string name="nav_pets_space">Pets &amp; Space</string>
+    <string name="cd_app_logo">KnowMyAge brand icon</string>
+    <string name="cd_toggle_theme">Toggle light or dark theme</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share_result">Share age statistics</string>
+    <string name="cd_pick_date">Open date picker</string>
+    <string name="cd_search_tools">Search calculators and decoders</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="website_url">https://www.knowmyage.com/</string>
+    <string name="website_display_url">www.knowmyage.com</string>
+    <string name="cd_open_website">Open KnowMyAge web version in browser</string>
+    <string name="cd_privacy_permissions">View privacy and permissions status</string>
+</resources>

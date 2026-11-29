@@ -1,0 +1,6 @@
+{
+  "name": "KnowMyAge",
+  "description": "Precision age calculator, human life statistics, pet age converter, appliance serial number decoders, safety expiration checkers, and science tools for KnowMyAge.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
